@@ -1,2 +1,1 @@
-# sengine
-SE:ngine Wiki
+Wiki for SE:ngine
